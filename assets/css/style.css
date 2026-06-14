@@ -1,0 +1,44 @@
+body{
+    background-color: #f5f3ff;
+}
+
+.spinner{
+    position: fixed;
+    inset: 0;
+    background: rgba(255,255,255,.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.form-card,
+.comment-card{
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+}
+
+.comment-card .card-header{
+    background-color: #6d28d9;
+    color: #fff;
+}
+
+.comment-card .card-footer{
+    background-color: #ede9fe;
+}
+
+.comment-email{
+    color: #6d28d9;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.card-header h3{
+    margin: 0;
+    font-size: 18px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
